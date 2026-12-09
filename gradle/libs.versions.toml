@@ -14,8 +14,8 @@ jvmToolchain = "25"
 # and silently downloads it mid-build on every run. Pin it to what CI and the
 # dev container actually ship.
 buildTools = "37.0.0"
-kotlin = "2.4.21"
-ksp = "2.3.14"
+kotlin = "2.5.0"
+ksp = "2.3.15"
 
 coreKtx = "1.19.1"
 lifecycle = "2.11.0"
